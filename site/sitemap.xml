@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.example.com/dg-sets/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.example.com/dg-sets/open-type/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/dg-sets/silent-generators/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/dg-set-rental/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.example.com/dg-set-sales/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.example.com/dg-set-amc/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.example.com/industries/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/projects/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/about/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/contact/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+</urlset>

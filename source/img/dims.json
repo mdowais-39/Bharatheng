@@ -1,0 +1,126 @@
+{
+"open-dg-set-50-kva": [
+1200,
+800
+],
+"silent-dg-set-25-kva": [
+472,
+384
+],
+"silent-dg-set-82-kva": [
+900,
+567
+],
+"silent-dg-set-100-kva": [
+438,
+327
+],
+"logo-badge-160": [
+151,
+160
+],
+"logo-badge-400": [
+377,
+400
+],
+"be-generator-fleet": [
+1600,
+902
+],
+"be-office-exterior": [
+860,
+881
+],
+"be-industrial-installation": [
+1600,
+900
+],
+"be-construction-rental": [
+1600,
+900
+],
+"be-range-20-50": [
+1600,
+695
+],
+"be-open-dg-set": [
+1600,
+900
+],
+"be-home-hero-125kva": [
+1600,
+900
+],
+"be-factory-installation": [
+1422,
+941
+],
+"be-range-100-125": [
+1600,
+695
+],
+"be-control-panel": [
+1600,
+902
+],
+"be-electrical-commissioning": [
+1600,
+900
+],
+"be-dg-servicing": [
+1600,
+900
+],
+"be-workshop-spares": [
+1600,
+902
+],
+"be-range-5-15": [
+1600,
+697
+],
+"be-welding-generator": [
+1600,
+900
+],
+"be-transport-crane": [
+1600,
+901
+],
+"be-silent-dg-koel": [
+1600,
+900
+],
+"be-range-63-82": [
+1600,
+695
+],
+"be-breakdown-diagnostics": [
+1600,
+900
+],
+"be-event-silent-dg": [
+1600,
+901
+],
+"silent-dg-set-5-kva": [
+470,
+460
+],
+"silent-dg-set-small": [
+900,
+803
+],
+"silent-dg-set-mid": [
+600,
+600
+],
+"silent-dg-set-82-5-kva": [
+900,
+826
+],
+"silent-dg-set-125-kva": [
+500,
+500
+]
+}
