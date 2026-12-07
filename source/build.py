@@ -7,6 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(HERE, "..", "site")
 CANVAS = os.path.join(HERE, "..", "canvas", "project")
 BUILD_DATE = "2026-12-07"
+GA_ID = "G-S2C8H5JX8M"  # Google Analytics 4 measurement ID
 
 RENDER = {"home": pages_a.home, "dgsets": pages_a.dgsets, "open": pages_a.open_page, "silent": pages_a.silent_page,
           "rental": pages_b.rental, "sales": pages_b.sales, "amc": pages_b.amc, "industries": pages_b.industries,
@@ -122,6 +123,15 @@ def static_page(key, body):
     return f'''<!doctype html>
 <html lang="en-IN">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+
+  gtag('config', '{GA_ID}');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -146,9 +156,6 @@ def static_page(key, body):
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="/assets/site.css">
 <script defer src="/assets/site.js"></script>
-<!-- Google Analytics 4: replace G-XXXXXXXXXX and uncomment
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
 <script type="application/ld+json">
 {jsonld(key)}
 </script>
