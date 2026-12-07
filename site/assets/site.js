@@ -1,6 +1,6 @@
 
 var BE = {
-  WA: "918722377377", EMAIL: "bharatengdbp@gmail.com",
+  WA: "918722377377", EMAIL: "bharathengdbp@gmail.com",
   LABELS: {"name": "Your name", "phone": "Phone / WhatsApp", "email": "Email", "company": "Company / organisation", "rental_type": "Rental duration type", "capacity": "Required capacity", "config": "Open or silent", "start_date": "Rental start date", "duration": "Expected duration", "location": "Site location", "application": "Application / industry", "fuel_operator": "Fuel & operator", "capacity_help": "Not sure which generator capacity I need? Help me choose.", "notes": "Additional requirements", "condition": "New or used", "brand": "Brand preference", "gen_brand": "Generator brand", "model": "Model", "units": "Number of generators", "service": "Service required", "issue": "Issue description", "urgency": "Urgency", "enquiry": "Enquiry type", "need": "I need to", "message": "Message"}, TITLES: {"rental": "DG set rental enquiry", "sales": "Generator sales enquiry", "amc": "AMC / service enquiry", "contact": "Website enquiry", "quick": "Quick enquiry"},
   CAPS: [5,7.5,10,15,20,25,30,40,50,63,82,82.5,100,125],
   compose: function (kind, form) {

@@ -13,7 +13,7 @@ NAME_UP = "BHARATH ENGINEERING"
 PHONE_E164 = "+918722377377"
 PHONE_DISPLAY = "+91 87223 77377"
 WA_NUM = "918722377377"
-EMAIL = "bharatengdbp@gmail.com"
+EMAIL = "bharathengdbp@gmail.com"
 STREET = "#37A, Near D-Mart Main Road"
 CITY = "Doddaballapur"
 REGION = "Karnataka"
@@ -85,7 +85,7 @@ PAGES = {
    "About Us", "home"),
  "contact": ("/contact/", "Contact.dc.html", "Contact",
    "Contact Bharath Engineering | Doddaballapur, Karnataka",
-   "Call or WhatsApp +91 87223 77377, email bharatengdbp@gmail.com, or visit #37A, Near D-Mart Main Road, Doddaballapur. Request a generator quotation.",
+   "Call or WhatsApp +91 87223 77377, email bharathengdbp@gmail.com, or visit #37A, Near D-Mart Main Road, Doddaballapur. Request a generator quotation.",
    "Contact", "home"),
 }
 NAV = ["home", "dgsets", "rental", "sales", "amc", "industries", "projects", "about", "contact"]
