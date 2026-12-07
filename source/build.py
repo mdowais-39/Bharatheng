@@ -6,7 +6,7 @@ import pages_a, pages_b
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(HERE, "..", "site")
 CANVAS = os.path.join(HERE, "..", "canvas", "project")
-BUILD_DATE = "2026-11-29"
+BUILD_DATE = "2026-12-07"
 
 RENDER = {"home": pages_a.home, "dgsets": pages_a.dgsets, "open": pages_a.open_page, "silent": pages_a.silent_page,
           "rental": pages_b.rental, "sales": pages_b.sales, "amc": pages_b.amc, "industries": pages_b.industries,

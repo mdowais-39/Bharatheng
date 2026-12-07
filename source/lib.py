@@ -7,7 +7,7 @@ import json, re
 from urllib.parse import quote
 
 # ---- business config (edit here) -------------------------------------------
-SITE_URL = "https://www.example.com"   # TODO: replace with the final domain before launch
+SITE_URL = "https://bharatheng.com"
 NAME = "Bharath Engineering"
 NAME_UP = "BHARATH ENGINEERING"
 PHONE_E164 = "+918722377377"
